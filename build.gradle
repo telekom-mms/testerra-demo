@@ -1,5 +1,5 @@
 ext {
-    testerraVersion = '2.12.1'
+    testerraVersion = '2.13'
 }
 
 subprojects {
